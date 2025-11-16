@@ -1,79 +1,241 @@
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>About Me</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    /* ====== Basic Page Styles ====== */
+    * {
+      box-sizing: border-box;
+    }
 
-    <title>{{ headline }}</title>
-    <link rel="stylesheet" href="./styles.scss" />
-    <link
-      rel="shortcut icon"
-      href="https://www.columbiaspectator.com/pb/resources/img/CDS_Favicon.ico"
-      type="image/x-icon"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Roboto:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+      background: #f5f5f7;
+      color: #222;
+      display: flex;
+      justify-content: center;
+      padding: 24px;
+    }
 
-  <body>
-    <include src="partials/navbar.html"></include>
+    .card {
+      max-width: 600px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 24px 24px 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    }
 
-    <div class="story-top">
-      <each loop="item in top">
-        <switch expression="item.type">
-          <case n="'image'">
-            <include src="partials/image.html"></include>
-          </case>
-          <case n="'graphic'">
-            <div class="graphic">
-              <if condition="item.value.asset === 'graphic-name.html'">
-                <include src="graphic-name.html"></include>
-              </if>
-            </div>
-          </case>
-        </switch>
-      </each>
+    .header {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .profile-pic {
+      width: 120px;
+      height: 120px;
+      border-radius: 16px;
+      object-fit: cover;
+      border: 2px solid #e0e0e0;
+    }
+
+    .name-location {
+      flex: 1;
+    }
+
+    .name {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .location {
+      font-size: 0.95rem;
+      color: #666;
+    }
+
+    .section {
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-weight: 600;
+      font-size: 1rem;
+      margin-bottom: 4px;
+    }
+
+    .section-content {
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    .link {
+      color: #0066cc;
+      text-decoration: none;
+    }
+
+    .link:hover {
+      text-decoration: underline;
+    }
+
+    .favorites-list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .favorites-list img {
+      margin-top: 10px;
+      width: 100%;
+      max-width: 350px;
+      border-radius: 12px;
+      display: block;
+      border: 2px solid #e5e5e5;
+    }
+
+    .button-row {
+      margin-top: 12px;
+      display: flex;
+      justify-content: flex-start;
+    }
+
+    button {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-size: 0.95rem;
+      font-weight: 500;
+      background: #111827;
+      color: #ffffff;
+      transition: transform 0.1s ease, box-shadow 0.1s ease,
+        background 0.1s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+    }
+
+    button:hover {
+      background: #1f2937;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+    }
+
+    button:active {
+      transform: translateY(0);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .more-about {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: #f3f4ff;
+      font-size: 0.9rem;
+      border: 1px solid #d4d7ff;
+    }
+
+    /* Small screens */
+    @media (max-width: 500px) {
+      .header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .profile-pic {
+        width: 100px;
+        height: 100px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- Header: Name + Picture + Where You're From -->
+    <div class="header">
+      <!-- Replace src with your own image URL or file path -->
+      <img
+        src="images/snoopy.jpeg"
+        alt="Your profile picture"
+        class="profile-pic"
+      />
+      <div class="name-location">
+        <!-- Name -->
+        <div class="name">Wilson Zhen</div>
+        <!-- Where you're from -->
+        <div class="location">Yuma, AZ</div>
+      </div>
     </div>
 
-    <if condition="USE_COVER_HED">
-      <include src="partials/header-cover.html"></include>
-    </if>
-    <else>
-      <include src="partials/header.html"></include>
-    </else>
-
-    <div class="story">
-      <each loop="item in body">
-        <switch expression="item.type">
-          <case n="'text'">
-            <include src="partials/paragraph.html"></include>
-          </case>
-          <case n="'subhed'">
-            <include src="partials/subhed.html"></include>
-          </case>
-          <case n="'image'">
-            <include src="partials/image.html"></include>
-          </case>
-          <case n="'illustration'">
-            <include src="partials/image.html"></include>
-          </case>
-          <case n="'other'">
-            <include src="partials/other-embed.html"></include>
-          </case>
-          <case n="'graphic'">
-            <div class="graphic">
-              <if condition="item.value.asset === 'graphic-name.html'">
-                <include src="graphic-name.html"></include>
-              </if>
-            </div>
-          </case>
-        </switch>
-      </each>
+    <!-- Short Bio -->
+    <div class="section">
+      <div class="section-title">Short bio</div>
+      <div class="section-content">
+        This is Wilson's intro. 
+      </div>
     </div>
 
-    <include src="partials/footer.html"></include>
+    <!-- Website Link -->
+    <div class="section">
+      <div class="section-title">Website I visit a lot</div>
+      <div class="section-content">
+        <!-- Replace href + text with your own website -->
+        <a href="https://courseworks2.columbia.edu/" target="_blank" class="link">
+          here
+        </a>
+      </div>
+    </div>
 
-    <script src="./script.js"></script>
-  </body>
+    <!-- Favorite TV show & Movie -->
+    <div class="section">
+      <div class="section-title">Most Recently Watched</div>
+      <div class="section-content">
+        <ul class="favorites-list">
+            <li>
+              <strong>TV show:</strong> How I Met Your Mother 
+              <img id="showImage" src="images/mother.jpg">
+            </li>
+      
+            <li style="margin-top: 20px;">
+              <strong>Movie:</strong> Freakier Friday 
+              <img id="movieImage" src="images/freaky.jpg">
+            </li>
+          </ul>
+      </div>
+    </div>
+
+    <!-- Button + More About Me (hidden by default) -->
+    <div class="button-row">
+      <button id="toggle-more">Show more about me</button>
+    </div>
+
+    <div id="more-about" class="more-about hidden">
+      hi graphics!
+    </div>
+  </div>
+
+  <script>
+    // Button functionality: show/hide the "More about me" section
+    const toggleButton = document.getElementById("toggle-more");
+    const moreAbout = document.getElementById("more-about");
+
+    toggleButton.addEventListener("click", () => {
+      const isHidden = moreAbout.classList.contains("hidden");
+      if (isHidden) {
+        moreAbout.classList.remove("hidden");
+        toggleButton.textContent = "Hide more about me";
+      } else {
+        moreAbout.classList.add("hidden");
+        toggleButton.textContent = "Show more about me";
+      }
+    });
+  </script>
+</body>
 </html>

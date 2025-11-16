@@ -7,12 +7,64 @@
       "root": "./src/partials",
       "locals": {
         "top": [],
-        "body": [],
-        "USE_NEWS_NAV": true,
+        "body": [
+          {
+            "type": "text",
+            "value": "Columbia Athletics raised $4,362,234 Tuesday on Giving Day with a total of 4,346 gifts. Women’s basketball led fundraising with $422,438.21 raised, and fencing took in the most individual gifts at 591."
+          },
+          {
+            "type": "text",
+            "value": "Women’s basketball, coming off its <a href=\"https://www.columbiaspectator.com/sports/2025/03/20/womens-basketball-earns-first-ncaa-tournament-victory-in-program-history-takes-down-washington/\">most successful</a> season in program history, had a historic Giving Day, surpassing the previous year’s haul by $81,724.33 across 199 donations. Despite raising the most money, women’s basketball only ranked fifth in the number of individual donations, suggesting that many were higher dollar contributions."
+          },
+          {
+            "type": "text",
+            "value": "Football, the highest earner in 2024’s Giving Day, ranked second this year, raising $349,205. This marked a steep drop-off for the 2024 Ivy League <a href=\"https://www.columbiaspectator.com/sports/2024/11/23/football-beats-cornell-keeping-the-lions-in-contention-for-ivy-league-title/\">champions</a>, falling from last year’s $431,026.85. Cross country and track and field had the third highest donation total, raising $294,025.26 in a 41 percent increase from 2024."
+          },
+          {
+            "type": "text",
+            "value": "Thirteen teams raised less money than last year. Women’s golf donations fell dramatically from $116,662.42 in 2024 to just $75,000 on Tuesday, the sharpest decrease among the Division I teams."
+          },
+          {
+            "type": "text",
+            "value": "Baseball had a strong Giving Day following its Ivy League tournament <a href=\"https://www.columbiaspectator.com/sports/2025/05/23/baseball-wins-ivy-league-tournament-clinches-ncaa-bid/\">victory</a> this year, raising $238,796.54, a significant jump from last year’s $186,135. Men’s basketball, ahead of its upcoming season under the <a href=\"https://www.columbiaspectator.com/sports/2025/03/24/kevin-hovde-announced-as-new-mens-basketball-head-coach/\">new leadership</a> of head coach Kevin Hovde, took in $213,232 across just 50 donations. Up from $126,245 in 2024, this was the largest increase in donation totals."
+          },
+          {
+            "type": "text",
+            "value": "Volleyball, which has struggled competitively in the Ivy League over the last few seasons, raised the least of the Division I teams, only earning $22,064 from 104 donations. This was less than women’s club rugby raised, managing $26,865 with 163 contributions."
+          },
+          {
+            "type": "text",
+            "value": "Leadin. Something to draw the reader in. Graphics is the only visuals and words desk at the Spectator."
+          },
+          {
+            "type": "text",
+            "value": "Nutgraf. What is the meat of the story? Why does this matter?"
+          },
+          {
+            "type": "text",
+            "value": "<i>City News Editor Tsehai Alfred can be contacted at </i><i>tsehai.alfred@columbiaspectator.com</i><i> Follow her on X </i><a href=\"https://x.com/tsehaialfred?lang=en\"><i>@TsehaiAlfred.</i></a><i> </i>"
+          },
+          {
+            "type": "text",
+            "value": "<i>Graphics Editor Jenny Ye can be contacted at </i><a href=\"mailto:jenny.ye@columbiaspectator.com\"><i>jenny.ye@columbiaspectator.com</i></a><i>. </i><i>Follow Spectator on X </i><a href=\"https://twitter.com/columbiaspec?lang=en\"><i>@ColumbiaSpec</i></a><i>.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<b><i>Want to keep up with breaking news? Subscribe to our </i></b><a href=\"https://columbiaspectator.us4.list-manage.com/subscribe?u=a3d2eeb1ae5560ca04f82f042&id=e51c51d62d\"><b><i>email newsletter </i></b></a><b><i>and like Spectator on </i></b><a href=\"https://www.facebook.com/columbiaspectator\"><b><i>Facebook</i></b></a><b><i>. </i></b>"
+          }
+        ],
+        "headline": "Columbia Athletics raises $4.4 million on Giving Day as women’s basketball breaks fundraising record",
+        "dek": "After the city submitted a land use application on Feb. 13, avoiding the public’s input, community members urged the City Council to remove it—and they did.",
+        "date": "April 2, 2025",
+        "byline": "By <a href=\"https://www.columbiaspectator.com/contributors/tsehai-alfred/\">Tsehai Alfred</a>",
+        "byline2": "Graphic by <a href=\"https://www.columbiaspectator.com/contributors/jenny-ye/\">Jenny Ye</a> and <a href=\"https://www.columbiaspectator.com/contributors/wilson-zhen/\">Wilson Zhen</a>",
+        "cover_asset": "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWE2MDJiMnYxYmUyMmdkendsdzhlOHE2MjdyMnoxNm51NTAxbDFicyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/OwXMyUBbXezpG75UTR/giphy.gif",
+        "cover_caption": "Judy Goldstein / Senior Staff Photographer",
+        "USE_NEWS_NAV": false,
         "USE_EYE_NAV": false,
-        "USE_COVER_HED": false,
+        "USE_COVER_HED": true,
         "IS_EMBED": false,
-        "DOC_URL": null
+        "DOC_URL": "https://docs.google.com/document/d/1dM21UcArVRHLkOYcFLZxojWjmU5ORpQZ8YTRVw69msU/edit?usp=sharing"
       }
     }
   }
